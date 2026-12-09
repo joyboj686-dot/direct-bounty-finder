@@ -1,0 +1,2566 @@
+{
+ "_note": "Seeded from BOUNTY-RULES.md scoreboard + direct-web3-sweep-2026-12-02.md + direct-web3-sweep-2026-12-03.md + new-bounties-sweep-2026-12-01/02/03.md. Keys are normalized names (filters.normalize_name). The bot only reports candidates NOT in this map.",
+ "enclaus_tasks": {},
+ "last_run": "2026-12-09 02:58 IST",
+ "programs": {
+  "1password": {
+   "date": "2026-12-03",
+   "display": "1Password",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "4 invest": {
+   "date": "2026-12-03",
+   "display": "4 Invest",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "7.exchange": {
+   "date": "2026-12-07",
+   "display": "7.Exchange",
+   "reason": "Discretionary-only rewards ('determined at 7.Exchange's discretion'), smart contracts pre-deployment, Discord-ticket reporting",
+   "source": "dork-leg 2026-12-07 15:00 run",
+   "url": "https://docs.7.exchange/security/bug-bounty-program",
+   "verdict": "KILL"
+  },
+  "abcfitness": {
+   "date": "2026-12-03",
+   "display": "Abcfitness",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://bugbounty.fyi/programs/abcfitness",
+   "verdict": "KILL"
+  },
+  "across": {
+   "date": "2026-12-03",
+   "display": "Across",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "CHECKED"
+  },
+  "adafruit": {
+   "date": "2026-12-07",
+   "display": "Adafruit",
+   "reason": "Low tier $25-50 via PayPal and/or store credit, High $100-150; floor is $25, below the $50 bar; amounts discretionary above listed ranges; electronics store, off-lane",
+   "source": "dork-leg 2026-12-07 18:00 run (search-indexed copy of adafruit.com responsible-disclosure page)",
+   "url": "https://www.adafruit.com/reportingsecurityissues",
+   "verdict": "KILL"
+  },
+  "aeredium": {
+   "date": "2026-12-03",
+   "display": "AEREDIUM",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "aleo": {
+   "date": "2026-12-04",
+   "display": "Aleo",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://bugbounty.fyi/programs/aleo",
+   "verdict": "KILL"
+  },
+  "altera": {
+   "date": "2026-12-05",
+   "display": "Altera",
+   "score": 2,
+   "source": "new-bug-bounty-search 2026-12-05 12:00 IST",
+   "url": "https://bugbounty.fyi/programs/altera",
+   "verdict": "STOP"
+  },
+  "alto": {
+   "date": "2026-12-03",
+   "display": "Alto",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "CHECKED"
+  },
+  "amet": {
+   "date": "2026-12-03",
+   "display": "Amet",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "anome": {
+   "date": "2026-12-03",
+   "display": "Anome",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "another card": {
+   "date": "2026-12-03",
+   "display": "Another Card",
+   "source": "defillama-recent",
+   "url": "https://anotherapp.io/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "anti fraud bounty": {
+   "date": "2026-12-03",
+   "display": "Anti Fraud Bounty",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://bugbounty.fyi/programs/anti-fraud-bounty",
+   "verdict": "KILL"
+  },
+  "arionpay": {
+   "date": "2026-12-03",
+   "display": "ArionPay",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "arl protocol": {
+   "date": "2026-12-03",
+   "display": "ARL Protocol",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "atlassian": {
+   "date": "2026-12-03",
+   "display": "Atlassian",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "atlasx perps": {
+   "date": "2026-12-03",
+   "display": "ATLASX Perps",
+   "source": "defillama-recent",
+   "url": "https://atlx.ai",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "atoma perps": {
+   "date": "2026-12-08",
+   "display": "ATOMA Perps",
+   "source": "defillama-recent",
+   "url": "https://atoma.fi",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "audit comp intmax v3": {
+   "date": "2026-12-07",
+   "display": "Audit Comp | Intmax V3",
+   "reason": "Immunefi-hosted audit contest, Crit-only $21,000 shared pot, Rust/ZK circuits; skipped platform + audit contest with shared pot only",
+   "source": "fyi newly-launched 2026-12-07 18:00 run (fyi program page, tracked since 7 Dec 2026)",
+   "url": "https://bugbounty.fyi/programs/audit-comp-intmax-v3",
+   "verdict": "SKIP"
+  },
+  "aurigami": {
+   "date": "2026-12-03",
+   "display": "Aurigami",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "autofi": {
+   "date": "2026-12-03",
+   "display": "Autofi",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://bugbounty.fyi/programs/autofi",
+   "verdict": "KILL"
+  },
+  "axel springer": {
+   "date": "2026-12-03",
+   "display": "Axel Springer",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "backlight": {
+   "date": "2026-12-03",
+   "display": "Backlight",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "backlight inspectiv": {
+   "date": "2026-12-03",
+   "display": "Backlight Inspectiv",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://bugbounty.fyi/programs/backlight-inspectiv",
+   "verdict": "KILL"
+  },
+  "backlight inspectiv 2": {
+   "date": "2026-12-03",
+   "display": "Backlight Inspectiv 2",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://bugbounty.fyi/programs/backlight-inspectiv-2",
+   "verdict": "KILL"
+  },
+  "backlight inspectiv 3": {
+   "date": "2026-12-03",
+   "display": "Backlight Inspectiv 3",
+   "source": "bugbounty.fyi newly-launched slug",
+   "verdict": "CHECKED"
+  },
+  "backlight inspectiv 4": {
+   "date": "2026-12-03",
+   "display": "Backlight Inspectiv 4",
+   "source": "bugbounty.fyi newly-launched slug",
+   "verdict": "CHECKED"
+  },
+  "bankr": {
+   "date": "2026-12-03",
+   "display": "Bankr",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "CHECKED"
+  },
+  "base everest": {
+   "date": "2026-12-03",
+   "display": "Base Everest",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "beanstalk": {
+   "date": "2026-12-03",
+   "display": "Beanstalk",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "beanstalk sherlock": {
+   "date": "2026-12-03",
+   "display": "Beanstalk Sherlock",
+   "source": "bugbounty.fyi newly-launched slug",
+   "verdict": "KILL"
+  },
+  "beastfarmer lab a": {
+   "date": "2026-12-07",
+   "display": "BeastFarmer Lab A (Mantis)",
+   "reason": "Mantis bounty, fixed reward 10 USDC - below the $50 floor.",
+   "source": "new-bug-bounty-search 2026-12-07 00:00 IST (Mantis leg)",
+   "url": "https://mantis.inverse.finance/bounties/beastfarmer-lab-a-8841/beast-bounty-a-8841",
+   "verdict": "KILL"
+  },
+  "betfury": {
+   "date": "2026-12-03",
+   "display": "BetFury",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "bigone hack bounty": {
+   "date": "2026-12-03",
+   "display": "BigONE Hack Bounty",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "bima lending": {
+   "date": "2026-12-03",
+   "display": "BIMA Lending",
+   "source": "defillama-recent",
+   "url": "https://bima.money/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "bimex": {
+   "date": "2026-12-03",
+   "display": "Bimex",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "binance": {
+   "date": "2026-12-03",
+   "display": "Binance",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "bitcoin hyper l2 dualdefense audit": {
+   "date": "2026-12-04",
+   "display": "Bitcoin Hyper L2 DualDefense Audit",
+   "source": "new-bug-bounty-search 2026-12-04 03:00 IST scout: HackenProof + shared pool + rep/KYC gate + Critical-only",
+   "verdict": "KILL"
+  },
+  "bitdefender": {
+   "date": "2026-12-07",
+   "display": "Bitdefender",
+   "reason": "Min $100 stated but no per-severity table, amounts fully discretionary (\"validity and value lies exclusively with our team\"), no safe harbor stated, program live since Dec 2015, scope is AV/desktop products (Total Security, GravityZone, antimalware engines) off-lane; floor +1, ceiling 0, picked-clean 0, fresh 0, lane 0, cheap +1, new-code 0",
+   "score": 3,
+   "source": "dork-leg 2026-12-07 18:00 run (manual verify live bitdefender.com bug bounty page)",
+   "url": "https://www.bitdefender.com/en-bz/site/view/bug-bounty",
+   "verdict": "STOP-3/10"
+  },
+  "bitfinex": {
+   "date": "2026-12-03",
+   "display": "Bitfinex",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "bitget": {
+   "date": "2026-12-03",
+   "display": "Bitget",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "bitmex": {
+   "date": "2026-12-03",
+   "display": "BitMEX",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "bitpanda": {
+   "date": "2026-12-03",
+   "display": "Bitpanda",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "bitso": {
+   "date": "2026-12-03",
+   "display": "Bitso",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "bitunix web": {
+   "date": "2026-12-06",
+   "display": "Bitunix Web",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-06 00:00 IST direct-leg dork (fyi copy of HackenProof policy read 5 Dec): HackenProof platform SKIP; 100 rep gate; Crit $5k-10k / High $1k-3k, Low floor unverified",
+   "url": "https://bugbounty.fyi/programs/bitunix-web",
+   "verdict": "KILL"
+  },
+  "blackboard aster": {
+   "date": "2026-12-03",
+   "display": "Blackboard Aster",
+   "source": "defillama-recent",
+   "url": "https://blackboard.fi",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "blockchain com": {
+   "date": "2026-12-03",
+   "display": "Blockchain.com",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "blofin crypto": {
+   "date": "2026-12-03",
+   "display": "BloFin Crypto",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "blofin web mobile": {
+   "date": "2026-12-03",
+   "display": "BloFin Web & Mobile",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "blueberry": {
+   "date": "2026-12-03",
+   "display": "Blueberry",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "bluefin spot contracts": {
+   "date": "2026-12-06",
+   "display": "Bluefin Spot Contracts",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-06 00:00 IST direct-leg (fyi recently-changed, scope swap 4 Dec; fyi copy of HackenProof policy read 4 Dec): HackenProof platform SKIP; 100 rep gate + $5/report fee + KYC required; Med $0 / Low $0, only Critical $10k-15k / High $5k published; Sui Move contracts",
+   "url": "https://bugbounty.fyi/programs/bluefin-spot-contracts",
+   "verdict": "KILL"
+  },
+  "bnb chain": {
+   "date": "2026-12-03",
+   "display": "BNB Chain",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "bob": {
+   "date": "2026-12-03",
+   "display": "BOB",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "boursobank": {
+   "date": "2026-12-03",
+   "display": "BoursoBank",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "boxexchanger": {
+   "date": "2026-12-06",
+   "display": "BoxExchanger",
+   "score": 6,
+   "source": "new-bug-bounty-search 2026-12-06 00:00 IST direct-leg (fyi recently-changed, scope+ iOS app 5 Dec; manual verify live policy boxexchanger.net/docs/bug-bounty/): direct/self-hosted crypto exchange, API & DB $100-10,000 / Client web $70-5,000 / Admin web $100-8,000 / iOS $100-6,000; fixed per-type amounts (RCE financial $10k, order manipulation $8k, balance manipulation $7k, other financial/data-loss $500-5,000, auth bypass $1,500, CSRF/SSRF $1,000, other $100-500); email security@boxexchanger.net, 72h deadline; partial safe harbor; banking details under own name or crypto wallet to get paid; no fee/rep/video/AI-ban; scored 6/10 GO-CONDITIONAL (floor +1, ceiling +1, picked-clean +1, fresh +1 scope change, lane +1, cheap +1, new-code 0)",
+   "url": "https://www.boxexchanger.net/docs/bug-bounty/",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "braavos wallet": {
+   "date": "2026-12-03",
+   "display": "Braavos Wallet",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "bron": {
+   "date": "2026-12-03",
+   "display": "Bron",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "btr v2": {
+   "date": "2026-12-03",
+   "display": "BTR V2",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://btr.markets",
+   "verdict": "UNVERIFIED"
+  },
+  "bug bounty workbench": {
+   "date": "2026-12-05",
+   "display": "bug-bounty-workbench",
+   "score": 2,
+   "source": "bot-run",
+   "url": "https://raw.githubusercontent.com/briembra/bug-bounty-workbench/master/SECURITY.md",
+   "verdict": "UNVERIFIED"
+  },
+  "bullish com": {
+   "date": "2026-12-03",
+   "display": "Bullish.com",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "burnt labs": {
+   "date": "2026-12-03",
+   "display": "Burnt Labs",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "buttonwood cash": {
+   "date": "2026-12-03",
+   "display": "Buttonwood Cash",
+   "source": "defillama-recent",
+   "url": "https://button.finance",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "bwalletx": {
+   "date": "2026-12-05",
+   "display": "bWalletX (b-Aware)",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-05 12:00 IST",
+   "url": "https://www.bwalletx.com/b-Aware",
+   "verdict": "KILL"
+  },
+  "bybit": {
+   "date": "2026-12-03",
+   "display": "Bybit",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "byte federal": {
+   "date": "2026-12-03",
+   "display": "Byte Federal",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "CHECKED"
+  },
+  "byte perps": {
+   "date": "2026-12-03",
+   "display": "BYTE Perps",
+   "source": "defillama-recent",
+   "url": "https://beta.byte.bingo",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "carbium": {
+   "date": "2026-12-03",
+   "display": "Carbium",
+   "source": "defillama-recent",
+   "url": "https://carbium.sh/quote",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "cardinal": {
+   "date": "2026-12-03",
+   "display": "Cardinal",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "cardsiq": {
+   "date": "2026-12-03",
+   "display": "CardsIQ",
+   "source": "defillama-recent",
+   "url": "https://cardsiq.io",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "cashi card": {
+   "date": "2026-12-03",
+   "display": "Cashi Card",
+   "source": "defillama-recent",
+   "url": "https://cashi.com/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "challenge 1126": {
+   "date": "2026-12-03",
+   "display": "Challenge 1126",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://bugbounty.fyi/programs/challenge-1126",
+   "verdict": "KILL"
+  },
+  "chromium": {
+   "date": "2026-12-03",
+   "display": "Chromium",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "ciphertrade dex": {
+   "date": "2026-12-03",
+   "display": "CipherTrade DEX",
+   "source": "defillama-recent",
+   "url": "https://app.ciphertrade.org/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "circle": {
+   "date": "2026-12-03",
+   "display": "Circle",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "clearproof": {
+   "date": "2026-12-03",
+   "display": "Clearproof",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "cloudways by digitalocean": {
+   "date": "2026-12-03",
+   "display": "Cloudways by DigitalOcean",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "coca card": {
+   "date": "2026-12-03",
+   "display": "COCA Card",
+   "source": "defillama-recent",
+   "url": "https://www.coca.xyz/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "cockroach labs": {
+   "date": "2026-12-03",
+   "display": "Cockroach Labs",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "cockroach labs inspectiv": {
+   "date": "2026-12-03",
+   "display": "Cockroach Labs Inspectiv",
+   "source": "bugbounty.fyi newly-launched slug",
+   "verdict": "CHECKED"
+  },
+  "coffer protocol": {
+   "date": "2026-12-03",
+   "display": "Coffer Protocol",
+   "source": "defillama-recent",
+   "url": "https://coffer.bond",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "coin98": {
+   "date": "2026-12-03",
+   "display": "Coin98",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "coincall": {
+   "date": "2026-12-03",
+   "display": "Coincall",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "coincryptorank": {
+   "date": "2026-12-03",
+   "display": "CoinCryptoRank",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "coinex": {
+   "date": "2026-12-03",
+   "display": "CoinEx",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "coinpayments": {
+   "date": "2026-12-03",
+   "display": "CoinPayments",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "coinspot": {
+   "date": "2026-12-03",
+   "display": "CoinSpot",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "convex finance": {
+   "date": "2026-12-03",
+   "display": "Convex Finance",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "CHECKED"
+  },
+  "coolwallet": {
+   "date": "2026-12-03",
+   "display": "CoolWallet",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "coral finance": {
+   "date": "2026-12-03",
+   "display": "Coral Finance",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "corda": {
+   "date": "2026-12-03",
+   "display": "Corda",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "cregis": {
+   "date": "2026-12-03",
+   "display": "Cregis",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "cryptex vault": {
+   "date": "2026-12-08",
+   "display": "Cryptex Vault",
+   "source": "new-bug-bounty-search 2026-12-08 21:00 IST dork leg (re-added 2026-12-09 00:00 IST after bot rewrite clobbered it)",
+   "verdict": "KILL"
+  },
+  "cryptex-vault": {
+   "date": "2026-12-08",
+   "display": "Cryptex Vault",
+   "reason": "No paid bounty \u2014 responsible disclosure only, no monetary reward (cryptex-vault.com/security/responsible-disclosure)",
+   "source": "dork-leg 2026-12-08 21:00 run",
+   "url": "https://www.cryptex-vault.com/security/responsible-disclosure",
+   "verdict": "KILL"
+  },
+  "crypto com tokenized stocks": {
+   "date": "2026-12-03",
+   "display": "Crypto.com Tokenized Stocks",
+   "source": "defillama-recent",
+   "url": "https://crypto.com/document/fcmu-tokenised-equities-terms",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "crypto of thrones": {
+   "date": "2026-12-03",
+   "display": "Crypto of Thrones",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "cryptofarmers": {
+   "date": "2026-12-06",
+   "display": "CryptoFarmers",
+   "score": 2,
+   "source": "manual-run-2026-12-06-0600",
+   "url": "https://cfm.cx/bug-bounty/",
+   "verdict": "KILL"
+  },
+  "cryptohopper": {
+   "date": "2026-12-06",
+   "display": "Cryptohopper",
+   "reason": "No fixed minimum or maximum \u2014 discretionary-only payouts; rewards may be subscription, not cash",
+   "source": "dork-leg 2026-12-06 18:00 run",
+   "url": "https://www.cryptohopper.com/security-bounty",
+   "verdict": "KILL"
+  },
+  "cryptomarvel": {
+   "date": "2026-12-08",
+   "display": "CryptoMarvel",
+   "reason": "2023 announcement (Low $50-100 / Med $150-300 / High $400-800 / Crit $1,000-2,000) but exchange is dead: cryptomarvel.com now a Spaceship domain-for-sale page ($100), no live program, no submission route",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-08 09:00 IST dork leg (verified live: domain for sale)",
+   "url": "https://www.cryptomarvel.com/Article/detail/id/17",
+   "verdict": "KILL"
+  },
+  "cryptotocash": {
+   "date": "2026-12-05",
+   "display": "CryptoToCash",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-05 12:00 IST",
+   "url": "https://cryptotocash.net/bug-bounty-responsible-disclosure-how-to-report-vulnerability",
+   "verdict": "KILL"
+  },
+  "cs deals": {
+   "date": "2026-12-03",
+   "display": "CS.DEALS",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "cubiswap": {
+   "date": "2026-12-03",
+   "display": "CUBISwap",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "current finance": {
+   "date": "2026-12-03",
+   "display": "Current Finance",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "curve stellar": {
+   "date": "2026-12-03",
+   "display": "Curve Stellar",
+   "source": "defillama-recent",
+   "url": "https://stellar.curve.finance",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "cvent": {
+   "date": "2026-12-03",
+   "display": "Cvent",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "cybersec toolkit": {
+   "date": "2026-12-04",
+   "display": "cybersec-toolkit",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://raw.githubusercontent.com/26zl/cybersec-toolkit/main/SECURITY.md",
+   "verdict": "UNVERIFIED"
+  },
+  "cygnus finance": {
+   "date": "2026-12-03",
+   "display": "Cygnus Finance",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "dapper labs": {
+   "date": "2026-12-03",
+   "display": "Dapper Labs",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "deadstock": {
+   "date": "2026-12-08",
+   "display": "Deadstock",
+   "source": "defillama-recent",
+   "url": "https://deadstock.gg",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "deepbrain chain": {
+   "date": "2026-12-03",
+   "display": "DeepBrain Chain",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "degis": {
+   "date": "2026-12-03",
+   "display": "Degis",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "deribit": {
+   "date": "2026-12-03",
+   "display": "Deribit",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "dex.cr": {
+   "date": "2026-12-05",
+   "display": "Dex.CR",
+   "score": 5,
+   "source": "new-bug-bounty-search 2026-12-05 06:00 IST direct-leg dork (manual verify): direct dex.cr/bounties, Med $100-250 / Crit-High $2,000-8,000, no KYC to get paid, video optional (screenshots/code ok), scope dex.cr + subdomains; scored 5/10 STOP (ceiling $8k cap < $10k, launch date unverifiable, submission email/form not visible in fetched page)",
+   "url": "https://www.dex.cr/bounties",
+   "verdict": "STOP-5/10"
+  },
+  "dex223": {
+   "date": "2026-12-03",
+   "display": "dex223-bug-bounty",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://raw.githubusercontent.com/rroland10/dex223-bug-bounty/main/SECURITY.md",
+   "verdict": "UNVERIFIED"
+  },
+  "dextrade": {
+   "date": "2026-12-08",
+   "display": "DEXTRADE",
+   "reason": "Low $50-100 / Med $100-300 / High $300-1,000 / Crit $1,000-2,000; full safe harbor, no fee/rep/video/AI-ban; but $2,000 ceiling, program stale (last updated ~528d ago), no submission email/form visible on own page (route unverified)",
+   "score": 4,
+   "source": "new-bug-bounty-search 2026-12-08 00:00 IST dork leg (verified live on own page)",
+   "url": "https://dextrade.com/bug-bounty/",
+   "verdict": "STOP-4/10"
+  },
+  "dia": {
+   "date": "2026-12-03",
+   "display": "DIA",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "dogpay card": {
+   "date": "2026-12-03",
+   "display": "DogPay Card",
+   "source": "defillama-recent",
+   "url": "https://dogpay.com/us/cards",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "dreamdex perps": {
+   "date": "2026-12-03",
+   "display": "dreamDEX Perps",
+   "source": "defillama-recent",
+   "url": "https://dreamdex.io",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "dropbox": {
+   "date": "2026-12-03",
+   "display": "Dropbox",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "dstny": {
+   "date": "2026-12-03",
+   "display": "Dstny",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "dydx": {
+   "date": "2026-12-03",
+   "display": "dYdX",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "easyperp": {
+   "date": "2026-12-03",
+   "display": "EasyPerp",
+   "source": "defillama-recent",
+   "url": "https://trade.easyperp.app",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "electroneum smart chain": {
+   "date": "2026-12-03",
+   "display": "Electroneum Smart Chain",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "enmonetic": {
+   "date": "2026-12-03",
+   "display": "Enmonetic",
+   "source": "defillama-recent",
+   "url": "https://enmonetic.com",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "entry fi card": {
+   "date": "2026-12-03",
+   "display": "Entry.fi Card",
+   "source": "defillama-recent",
+   "url": "https://entry.fi/cards",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "enzo finance": {
+   "date": "2026-12-03",
+   "display": "Enzo Finance",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "equorum revenue bonds": {
+   "date": "2026-12-03",
+   "display": "Equorum Revenue Bonds",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "erival": {
+   "date": "2026-12-03",
+   "display": "eRival",
+   "source": "defillama-recent",
+   "url": "https://erival.gg",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "escapehub launchpad": {
+   "date": "2026-12-03",
+   "display": "EscapeHub Launchpad",
+   "source": "defillama-recent",
+   "url": "https://escapehub.ai",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "escapeswap": {
+   "date": "2026-12-03",
+   "display": "EscapeSwap",
+   "source": "defillama-recent",
+   "url": "https://escapehub.ai",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "ether fi": {
+   "date": "2026-12-03",
+   "display": "Ether.fi",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "CHECKED"
+  },
+  "ethereum foundation": {
+   "date": "2026-12-03",
+   "display": "Ethereum Foundation",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "euler": {
+   "date": "2026-12-03",
+   "display": "Euler",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "exactly": {
+   "date": "2026-12-03",
+   "display": "Exactly",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "exodus": {
+   "date": "2026-12-03",
+   "display": "Exodus",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "exponent finance": {
+   "date": "2026-12-03",
+   "display": "Exponent Finance",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "CHECKED"
+  },
+  "felix health": {
+   "date": "2026-12-03",
+   "display": "Felix Health",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "figment": {
+   "date": "2026-12-03",
+   "display": "Figment",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "fira": {
+   "date": "2026-12-03",
+   "display": "Fira",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "fireblocks web": {
+   "date": "2026-12-03",
+   "display": "Fireblocks Web",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "flex": {
+   "date": "2026-12-03",
+   "display": "Flex",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "flexa": {
+   "date": "2026-12-03",
+   "display": "Flexa",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "fluvius": {
+   "date": "2026-12-03",
+   "display": "Fluvius",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "forex factory": {
+   "date": "2026-12-03",
+   "display": "Forex Factory",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "fractal bitcoin": {
+   "date": "2026-12-03",
+   "display": "Fractal Bitcoin",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "frax finance": {
+   "date": "2026-12-03",
+   "display": "Frax Finance",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "frontier finance": {
+   "date": "2026-12-03",
+   "display": "Frontier Finance",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "fuse": {
+   "date": "2026-12-03",
+   "display": "Fuse",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "gemini": {
+   "date": "2026-12-03",
+   "display": "Gemini",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "ghostdao": {
+   "date": "2026-12-03",
+   "display": "ghostDAO",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "glass labs": {
+   "date": "2026-12-07",
+   "display": "Glass Labs Inc. (glass.photo)",
+   "reason": "security.txt disclosure program with no cash rewards (fyi: 'No cash, Disclosure only'). Dec 6 scope adds (Windows/iPadOS/iOS/Android/APIs) are scope-only changes to a no-cash VDP.",
+   "source": "new-bug-bounty-search 2026-12-07 00:00 IST (fyi recent-changes leg, verified on fyi company page)",
+   "url": "https://bugbounty.fyi/companies/glass.photo",
+   "verdict": "KILL"
+  },
+  "glassdoor": {
+   "date": "2026-12-03",
+   "display": "Glassdoor",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "glow": {
+   "date": "2026-12-03",
+   "display": "Glow",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "gmoon": {
+   "date": "2026-12-03",
+   "display": "Gmoon",
+   "source": "defillama-recent",
+   "url": "https://gmoon.trade/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "grafana labs": {
+   "date": "2026-12-03",
+   "display": "Grafana Labs",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "grovex": {
+   "date": "2026-12-03",
+   "display": "GroveX",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "growstreams spot": {
+   "date": "2026-12-03",
+   "display": "GrowStreams Spot",
+   "source": "defillama-recent",
+   "url": "https://growstreams.xyz",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "hadronfi": {
+   "date": "2026-12-03",
+   "display": "HadronFi",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "halcyon dex": {
+   "date": "2026-12-03",
+   "display": "Halcyon DEX",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "hashkey": {
+   "date": "2026-12-03",
+   "display": "HashKey",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "hastra": {
+   "date": "2026-12-03",
+   "display": "Hastra",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "haystack router": {
+   "date": "2026-12-06",
+   "display": "Haystack Router",
+   "source": "defillama-recent",
+   "url": "https://hay.app/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "here technologies": {
+   "date": "2026-12-03",
+   "display": "HERE Technologies",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "hex vdp": {
+   "date": "2026-12-03",
+   "display": "Hex VDP",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "hex-vdp": {
+   "date": "2026-12-05",
+   "display": "Hex",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-05 21:00 IST fyi newly-launched: Intigriti Vulnerability Disclosure Program, no cash (already in Dec 3 Bugcrowd-evening sweep as Hex VDP); fails $50 floor filter",
+   "url": "https://bugbounty.fyi/programs/hex-vulnerability-disclosure-program",
+   "verdict": "KILL"
+  },
+  "hifriendbot": {
+   "date": "2026-12-03",
+   "display": "HiFriendBot",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "CHECKED"
+  },
+  "hollaex": {
+   "date": "2026-12-08",
+   "display": "HollaEx",
+   "source": "new-bug-bounty-search 2026-12-08 12:00 IST dork leg",
+   "verdict": "KILL"
+  },
+  "hookr": {
+   "date": "2026-12-03",
+   "display": "Hookr",
+   "source": "defillama-recent",
+   "url": "https://hookr.fun/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "hope": {
+   "date": "2026-12-03",
+   "display": "HOPE",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "htx": {
+   "date": "2026-12-03",
+   "display": "HTX",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "huntdeck": {
+   "date": "2026-12-03",
+   "display": "huntdeck",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://raw.githubusercontent.com/mdpsec/huntdeck/main/SECURITY.md",
+   "verdict": "UNVERIFIED"
+  },
+  "hunter audit lab": {
+   "date": "2026-12-07",
+   "display": "Hunter Audit Lab (Mantis)",
+   "reason": "Mantis bounty, fixed reward 25 USDC - below the $50 floor.",
+   "source": "new-bug-bounty-search 2026-12-07 00:00 IST (Mantis leg)",
+   "url": "https://mantis.inverse.finance/bounties/hunter-audit-lab/canary-bounty",
+   "verdict": "KILL"
+  },
+  "hyena": {
+   "date": "2026-12-03",
+   "display": "HyENA",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "hyperlend": {
+   "date": "2026-12-03",
+   "display": "HyperLend",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "hyperlink": {
+   "date": "2026-12-03",
+   "display": "HyperLink",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "CHECKED"
+  },
+  "hyperliquid": {
+   "date": "2026-12-03",
+   "display": "Hyperliquid",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "idx exchange": {
+   "date": "2026-12-03",
+   "display": "IDX Exchange",
+   "source": "defillama-recent",
+   "url": "https://dex.idxsolana.io",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "immutable": {
+   "date": "2026-12-03",
+   "display": "Immutable",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "imtoken": {
+   "date": "2026-12-03",
+   "display": "imToken",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "increment finance": {
+   "date": "2026-12-03",
+   "display": "Increment Finance",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "initverse": {
+   "date": "2026-12-03",
+   "display": "InitVerse",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "instaswap": {
+   "date": "2026-12-03",
+   "display": "InstaSwap",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://instaswap.com/security",
+   "verdict": "UNVERIFIED"
+  },
+  "intellistack inspectiv": {
+   "date": "2026-12-03",
+   "display": "Intellistack Inspectiv",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://bugbounty.fyi/programs/intellistack-inspectiv",
+   "verdict": "KILL"
+  },
+  "inunity": {
+   "date": "2026-12-03",
+   "display": "Inunity",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "inverse finance": {
+   "date": "2026-12-03",
+   "display": "Inverse Finance",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "iota": {
+   "date": "2026-12-03",
+   "display": "IOTA",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "isobath": {
+   "date": "2026-12-03",
+   "display": "isobath",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://raw.githubusercontent.com/isobath09-stack/isobath/main/SECURITY.md",
+   "verdict": "UNVERIFIED"
+  },
+  "ixs rwa": {
+   "date": "2026-12-03",
+   "display": "IXS RWA",
+   "source": "defillama-recent",
+   "url": "https://www.ixs.finance/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "jora": {
+   "date": "2026-12-03",
+   "display": "Jora",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "jpydf": {
+   "date": "2026-12-03",
+   "display": "JPYdf",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "kalmar": {
+   "date": "2026-12-03",
+   "display": "Kalmar",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "kasseal": {
+   "date": "2026-12-03",
+   "display": "Kasseal",
+   "source": "defillama-recent",
+   "url": "https://kasseal.com",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "kerne fi": {
+   "date": "2026-12-03",
+   "display": "Kerne.fi",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "kilocode": {
+   "date": "2026-12-05",
+   "display": "KiloCode",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-05 21:00 IST fyi newly-launched: Intigriti Vulnerability Disclosure Program, no cash; fails $50 floor filter",
+   "url": "https://bugbounty.fyi/programs/kilocode-vulnerability-disclosure-program",
+   "verdict": "KILL"
+  },
+  "klaviyo": {
+   "date": "2026-12-03",
+   "display": "Klaviyo",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "kraken": {
+   "date": "2026-12-03",
+   "display": "Kraken",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "kucoin managed": {
+   "date": "2026-12-03",
+   "display": "KuCoin Managed",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "kvmctf linux kvm hypervisor": {
+   "date": "2026-12-03",
+   "display": "Kvmctf Linux Kvm Hypervisor",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://bugbounty.fyi/programs/kvmctf-linux-kvm-hypervisor",
+   "verdict": "UNVERIFIED"
+  },
+  "kynekt": {
+   "date": "2026-12-06",
+   "display": "KYNEKT",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-06 09:00 IST direct-leg (fyi recently-changed, 7 scope adds 5 Dec; verified via fyi copy of own policy read 5 Dec): self-hosted GPS/IoT, NO cash rewards \u2014 VDP only, credit/hall of fame; full safe harbor",
+   "url": "https://bugbounty.fyi/programs/kynekt",
+   "verdict": "KILL"
+  },
+  "launchdarkly": {
+   "date": "2026-12-03",
+   "display": "LaunchDarkly",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "layer3": {
+   "date": "2026-12-03",
+   "display": "Layer3",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "layerzero atlas": {
+   "date": "2026-12-05",
+   "display": "LayerZero ATLAS",
+   "source": "defillama-recent",
+   "url": "https://atlas.layerzero.network/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "lbank": {
+   "date": "2026-12-03",
+   "display": "LBank",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "lido lend": {
+   "date": "2026-12-03",
+   "display": "Lido Lend",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "lightspark": {
+   "date": "2026-12-03",
+   "display": "Lightspark",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "lightspeed retail": {
+   "date": "2026-12-03",
+   "display": "Lightspeed Retail",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "lillytrade": {
+   "date": "2026-12-03",
+   "display": "LiLLyTrade",
+   "source": "defillama-recent",
+   "url": "https://lillytrade.xyz",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "liquidium wtf": {
+   "date": "2026-12-03",
+   "display": "Liquidium.WTF",
+   "source": "defillama-recent",
+   "url": "https://app.liquidium.wtf/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "liquity": {
+   "date": "2026-12-03",
+   "display": "Liquity",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "liquity v2": {
+   "date": "2026-12-03",
+   "display": "Liquity V2",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "liqwall": {
+   "date": "2026-12-03",
+   "display": "Liqwall",
+   "source": "defillama-recent",
+   "url": "https://liqwall.com",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "lista dao": {
+   "date": "2026-12-03",
+   "display": "Lista DAO",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "lista launchpool staking": {
+   "date": "2026-12-03",
+   "display": "Lista Launchpool Staking",
+   "source": "defillama-recent",
+   "url": "https://lista.org",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "lockdown make the agent break its own rules": {
+   "date": "2026-12-04",
+   "display": "Lockdown: Make the Agent Break Its Own Rules",
+   "source": "new-bug-bounty-search 2026-12-04 03:00 IST scout: huntr prompt-injection challenge, shared $15k leaderboard pot, not a bounty program",
+   "verdict": "KILL"
+  },
+  "lockin perps": {
+   "date": "2026-12-03",
+   "display": "lockin Perps",
+   "source": "defillama-recent",
+   "url": "https://lockin.cash",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "logichound": {
+   "date": "2026-12-09",
+   "display": "LogicHound",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://raw.githubusercontent.com/botis12/LogicHound/main/SECURITY.md",
+   "verdict": "UNVERIFIED"
+  },
+  "looputo": {
+   "date": "2026-12-08",
+   "display": "Looputo",
+   "source": "defillama-recent",
+   "url": "https://looputo.xyz",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "lordms recon": {
+   "date": "2026-12-08",
+   "display": "LordMs-Recon",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://raw.githubusercontent.com/Muhammet0-1/LordMs-Recon/main/SECURITY.md",
+   "verdict": "UNVERIFIED"
+  },
+  "love coin": {
+   "date": "2026-12-03",
+   "display": "LOVE Coin",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "loveh": {
+   "date": "2026-12-03",
+   "display": "LOVEH",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "lumen money": {
+   "date": "2026-12-03",
+   "display": "Lumen.Money",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "lumen swap": {
+   "date": "2026-12-03",
+   "display": "Lumen Swap",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "meta earth": {
+   "date": "2026-12-03",
+   "display": "Meta Earth",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "metamask": {
+   "date": "2026-12-03",
+   "display": "MetaMask",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "metric": {
+   "date": "2026-12-03",
+   "display": "Metric",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "mexc": {
+   "date": "2026-12-03",
+   "display": "Mexc",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "midas": {
+   "date": "2026-12-03",
+   "display": "Midas",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "minara": {
+   "date": "2026-12-03",
+   "display": "Minara",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "CHECKED"
+  },
+  "mind network": {
+   "date": "2026-12-03",
+   "display": "Mind Network",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "mojo perps": {
+   "date": "2026-12-03",
+   "display": "MOJO Perps",
+   "source": "defillama-recent",
+   "url": "https://www.mojo.trade",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "mojo spot": {
+   "date": "2026-12-03",
+   "display": "MOJO Spot",
+   "source": "defillama-recent",
+   "url": "https://www.mojo.trade",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "monolith stablecoin factory": {
+   "date": "2026-12-03",
+   "display": "Monolith Stablecoin Factory",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "moonpay": {
+   "date": "2026-12-03",
+   "display": "MoonPay",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "morpheus": {
+   "date": "2026-12-03",
+   "display": "Morpheus",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "CHECKED"
+  },
+  "morpho midnight adapter": {
+   "date": "2026-12-03",
+   "display": "Morpho Midnight Adapter",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "mutuum finance": {
+   "date": "2026-12-03",
+   "display": "Mutuum Finance",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "myetherwallet": {
+   "date": "2026-12-03",
+   "display": "MyEtherWallet",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "nado": {
+   "date": "2026-12-03",
+   "display": "Nado",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "nbx": {
+   "date": "2026-12-06",
+   "display": "NBX",
+   "reason": "Medium floor $25, Low $10 \u2014 below $50 floor",
+   "source": "dork-leg 2026-12-06 18:00 run",
+   "url": "https://nbx.com/en/security",
+   "verdict": "KILL"
+  },
+  "nest avr": {
+   "date": "2026-12-03",
+   "display": "nest AVR",
+   "source": "defillama-recent",
+   "url": "https://app.usenest.xyz/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "nestex": {
+   "date": "2026-12-05",
+   "display": "NestEx",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-05 12:00 IST",
+   "url": "https://trade.nestex.one/bugbounty",
+   "verdict": "KILL"
+  },
+  "nexo": {
+   "date": "2026-12-03",
+   "display": "Nexo",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "nexwest": {
+   "date": "2026-12-03",
+   "display": "Nexwest",
+   "source": "defillama-recent",
+   "url": "https://nexwest.app",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "nicehash": {
+   "date": "2026-12-06",
+   "display": "NiceHash",
+   "note": "No published reward table/floor \u2014 rewards \"calculated according to the NiceHash internal policy and are not negotiable\", paid in BTC only. Old program, not new. Fails stated-floor filter.",
+   "source": "new-bug-bounty-search 2026-12-06 15:00 IST dork leg",
+   "url": "https://test.nicehash.com/bug-bounty-program",
+   "verdict": "KILL"
+  },
+  "noirwallet": {
+   "date": "2026-12-03",
+   "display": "NoirWallet",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "nomad": {
+   "date": "2026-12-03",
+   "display": "Nomad",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "nubank": {
+   "date": "2026-12-03",
+   "display": "Nubank",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "nuuvem": {
+   "date": "2026-12-07",
+   "display": "Nuuvem",
+   "reason": "Low $100-299 table but sole discretion on whether any report qualifies for a monetary reward (no guaranteed floor); payment requires full name/address/tax ID/bank details; game store, scores ~4-5/10 below GO",
+   "source": "dork-leg 2026-12-07 15:00 run",
+   "url": "https://www.nuuvem.com/pe-en/security",
+   "verdict": "KILL"
+  },
+  "nvidia tensorrt llm": {
+   "date": "2026-12-03",
+   "display": "NVIDIA TensorRT-LLM",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "o1 exchange": {
+   "date": "2026-12-03",
+   "display": "o1 Exchange",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "o1 terminal": {
+   "date": "2026-12-03",
+   "display": "o1 Terminal",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "oath wallet": {
+   "date": "2026-12-08",
+   "display": "Oath Wallet",
+   "source": "new-bug-bounty-search 2026-12-08 12:00 IST dork leg",
+   "verdict": "KILL"
+  },
+  "octopus deploy": {
+   "date": "2026-12-03",
+   "display": "Octopus Deploy",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "okg": {
+   "date": "2026-12-03",
+   "display": "OKG",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "okta": {
+   "date": "2026-12-03",
+   "display": "Okta",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "okx": {
+   "date": "2026-12-03",
+   "display": "OKX",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "ondo perps": {
+   "date": "2026-12-03",
+   "display": "Ondo Perps",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "onyx protocol": {
+   "date": "2026-12-03",
+   "display": "Onyx Protocol",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "oobit card": {
+   "date": "2026-12-03",
+   "display": "Oobit Card",
+   "source": "defillama-recent",
+   "url": "https://www.oobit.com/crypto-card",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "openai safety": {
+   "date": "2026-12-03",
+   "display": "OpenAI Safety",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "opensea": {
+   "date": "2026-12-03",
+   "display": "OpenSea",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "ordo": {
+   "date": "2026-12-03",
+   "display": "ORDO",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "osero": {
+   "date": "2026-12-03",
+   "display": "Osero",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "osero sdk and swap api": {
+   "date": "2026-12-03",
+   "display": "Osero Sdk And Swap Api",
+   "source": "bugbounty.fyi newly-launched slug",
+   "verdict": "KILL"
+  },
+  "pacifica": {
+   "date": "2026-12-03",
+   "display": "Pacifica",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "CHECKED"
+  },
+  "pangolin aggregator": {
+   "date": "2026-12-08",
+   "display": "Pangolin Aggregator",
+   "source": "defillama-recent",
+   "url": "https://www.pangolin.exchange/swap",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "parity": {
+   "date": "2026-12-03",
+   "display": "Parity",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "partena professional": {
+   "date": "2026-12-03",
+   "display": "Partena Professional",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "patchstack alliance wordpress plugins and themes": {
+   "date": "2026-12-08",
+   "display": "Patchstack Alliance (WordPress plugins and themes)",
+   "source": "new-bug-bounty-search 2026-12-09 00:00 IST dork/manual leg",
+   "verdict": "KILL"
+  },
+  "pdq": {
+   "date": "2026-12-03",
+   "display": "PDQ",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "pear vaults": {
+   "date": "2026-12-03",
+   "display": "Pear Vaults",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "pendle": {
+   "date": "2026-12-03",
+   "display": "Pendle",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "pentest lab 1747": {
+   "date": "2026-12-03",
+   "display": "Pentest Lab 1747",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "perpslap": {
+   "date": "2026-12-03",
+   "display": "PerpSlap",
+   "source": "defillama-recent",
+   "url": "https://perpslap.eth.limo",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "personio": {
+   "date": "2026-12-03",
+   "display": "Personio",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "pi42": {
+   "date": "2026-12-07",
+   "display": "Pi42",
+   "reason": "'Up to' only (Crit up to INR 100,000 / Low up to INR 5,000), no per-finding floor",
+   "source": "dork-leg 2026-12-07 15:00 run",
+   "url": "https://Pi42.com/bug-bounty-program",
+   "verdict": "KILL"
+  },
+  "picoswap aggregator": {
+   "date": "2026-12-03",
+   "display": "PicoSwap Aggregator",
+   "source": "defillama-recent",
+   "url": "https://app.picoswap.xyz",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "picoswap perps": {
+   "date": "2026-12-03",
+   "display": "PicoSwap Perps",
+   "source": "defillama-recent",
+   "url": "https://app.picoswap.xyz",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "picoswap spot": {
+   "date": "2026-12-03",
+   "display": "PicoSwap Spot",
+   "source": "defillama-recent",
+   "url": "https://app.picoswap.xyz",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "planethoster": {
+   "date": "2026-12-03",
+   "display": "PlanetHoster",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "plasma one": {
+   "date": "2026-12-03",
+   "display": "Plasma One",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "pocket universe perps": {
+   "date": "2026-12-03",
+   "display": "Pocket Universe Perps",
+   "source": "defillama-recent",
+   "url": "https://www.pocketuniverse.app",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "pocket universe spot": {
+   "date": "2026-12-03",
+   "display": "Pocket Universe Spot",
+   "source": "defillama-recent",
+   "url": "https://www.pocketuniverse.app",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "poleaxe": {
+   "date": "2026-12-05",
+   "display": "POLEAXE",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://raw.githubusercontent.com/Fattah-990/POLEAXE/master/SECURITY.md",
+   "verdict": "UNVERIFIED"
+  },
+  "polkadot": {
+   "date": "2026-12-03",
+   "display": "Polkadot",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "polydash": {
+   "date": "2026-12-03",
+   "display": "Polydash",
+   "source": "defillama-recent",
+   "url": "https://polypad.family",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "polyfollow": {
+   "date": "2026-12-06",
+   "display": "Polyfollow",
+   "source": "defillama-recent",
+   "url": "https://www.polyfollow.com",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "polygon labs": {
+   "date": "2026-12-03",
+   "display": "Polygon Labs",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "polymesh": {
+   "date": "2026-12-05",
+   "display": "Polymesh Network",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-05 12:00 IST",
+   "url": "https://hashlock.com/bug-bounty/polymesh-network-bug-bounty",
+   "verdict": "KILL"
+  },
+  "pop social": {
+   "date": "2026-12-03",
+   "display": "Pop Social",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "port finance": {
+   "date": "2026-12-03",
+   "display": "Port Finance",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "prc.network": {
+   "date": "2026-12-07",
+   "display": "PRC Network",
+   "source": "new-bug-bounty-search 2026-12-07 06:00 IST fyi recent-changes scope-add follow-up (manual verify): live policy prc.network/security/responsible-disclosure (v1.0, 2025-09-07) \u2014 launch phase recognition-only (Hall of Fame + swag), monetary bounties 'planned... to be announced after initial audits'; target ranges 'up to' only, subject to change. No cash paid today = VDP, KILL.",
+   "url": "https://prc.network/security/responsible-disclosure",
+   "verdict": "KILL"
+  },
+  "precept": {
+   "date": "2026-12-03",
+   "display": "Precept",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "prime seo": {
+   "date": "2026-12-03",
+   "display": "Prime SEO",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "primexbt": {
+   "date": "2026-12-03",
+   "display": "PrimeXBT",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "probly": {
+   "date": "2026-12-03",
+   "display": "Probly",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "profi": {
+   "date": "2026-12-03",
+   "display": "ProFi",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "protocall": {
+   "date": "2026-12-07",
+   "display": "Protocall December Bug Bounty",
+   "reason": "Community marketing/QA contest, not a security bounty program: 'Final winners and prize amounts are chosen at our team's discretion', rewards up to $200, no per-finding floor; UI/UX glitches + suggestions.",
+   "source": "new-bug-bounty-search 2026-12-07 00:00 IST (Mantis/Remedy leg search)",
+   "url": "https://community.protocall.ch/t/december-bug-bounty-is-live-time-to-hunt/627",
+   "verdict": "KILL"
+  },
+  "proton": {
+   "date": "2026-12-03",
+   "display": "Proton",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "puffer": {
+   "date": "2026-12-03",
+   "display": "Puffer",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "pyth network": {
+   "date": "2026-12-05",
+   "display": "Pyth Network",
+   "score": 0,
+   "source": "manual-dork-2026-12-05-00:00",
+   "url": "https://immunefi.com/bug-bounty/pythnetwork/information/",
+   "verdict": "KILL"
+  },
+  "quantaureum": {
+   "date": "2026-12-03",
+   "display": "Quantaureum",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "quantova": {
+   "date": "2026-12-03",
+   "display": "Quantova",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "rapyd": {
+   "date": "2026-12-03",
+   "display": "Rapyd",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "ravn bridge aggregator": {
+   "date": "2026-12-03",
+   "display": "RAVN Bridge Aggregator",
+   "source": "defillama-recent",
+   "url": "https://ravn.exchange",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "ravn dex aggregator": {
+   "date": "2026-12-03",
+   "display": "RAVN DEX Aggregator",
+   "source": "defillama-recent",
+   "url": "https://ravn.exchange",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "raydium pool creation": {
+   "date": "2026-12-05",
+   "display": "Raydium Pool Creation",
+   "source": "defillama-recent",
+   "url": "https://raydium.io",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "razer inspectiv": {
+   "date": "2026-12-03",
+   "display": "Razer Inspectiv",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://bugbounty.fyi/programs/razer-inspectiv",
+   "verdict": "KILL"
+  },
+  "recon asm": {
+   "date": "2026-12-03",
+   "display": "recon-asm",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://raw.githubusercontent.com/asaura08/recon-asm/main/SECURITY.md",
+   "verdict": "UNVERIFIED"
+  },
+  "redstone": {
+   "date": "2026-12-03",
+   "display": "RedStone",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "redstone settle": {
+   "date": "2026-12-03",
+   "display": "RedStone Settle",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "redstone settle smart contracts api webapp": {
+   "date": "2026-12-03",
+   "display": "Redstone Settle Smart Contracts Api Webapp",
+   "source": "bugbounty.fyi newly-launched slug",
+   "verdict": "STOP"
+  },
+  "relay": {
+   "date": "2026-12-03",
+   "display": "Relay",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "CHECKED"
+  },
+  "rhea finance": {
+   "date": "2026-12-03",
+   "display": "Rhea Finance",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "ripio": {
+   "date": "2026-12-03",
+   "display": "Ripio",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "rivian bug bounty": {
+   "date": "2026-12-03",
+   "display": "Rivian Bug Bounty",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "rootstock labs": {
+   "date": "2026-12-03",
+   "display": "Rootstock Labs",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "rushr": {
+   "date": "2026-12-03",
+   "display": "Rushr",
+   "source": "defillama-recent",
+   "url": "https://rushr.trade",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "rxn prediction markets": {
+   "date": "2026-12-03",
+   "display": "RXN Prediction Markets",
+   "source": "defillama-recent",
+   "url": "https://rxn.gg",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "rysk": {
+   "date": "2026-12-03",
+   "display": "Rysk",
+   "score": 4,
+   "source": "bot-run",
+   "url": "https://bugbounty.fyi/programs/rysk",
+   "verdict": "KILL"
+  },
+  "safe": {
+   "date": "2026-12-03",
+   "display": "Safe",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "safe safe smart account": {
+   "date": "2026-12-03",
+   "display": "Safe Safe Smart Account",
+   "source": "bugbounty.fyi newly-launched slug",
+   "verdict": "CHECKED"
+  },
+  "safeheron": {
+   "date": "2026-12-03",
+   "display": "Safeheron",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "scallop scasui": {
+   "date": "2026-12-08",
+   "display": "Scallop scaSUI",
+   "source": "defillama-recent",
+   "url": "https://app.scallop.io",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "scroll": {
+   "date": "2026-12-03",
+   "display": "Scroll",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "securitycipher": {
+   "date": "2026-12-03",
+   "display": "SecurityCipher",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "sendsafely": {
+   "date": "2026-12-04",
+   "display": "SendSafely",
+   "source": "new-bug-bounty-search 2026-12-04 03:00 IST direct-leg dork (manual verify): flat P1 $1500 / P2 $500 / P3 $200, free trial, no video/fee/KYC; page last updated ~119d ago, regular pen-test + edgescan; scored 5/10 STOP (ceiling $1500, not fresh)",
+   "verdict": "STOP-5/10"
+  },
+  "seraph": {
+   "date": "2026-12-03",
+   "display": "Seraph",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "silkswap": {
+   "date": "2026-12-03",
+   "display": "SilkSwap",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "skylink": {
+   "date": "2026-12-05",
+   "display": "SkyLink",
+   "source": "defillama-recent",
+   "url": "https://app.sky.money/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "somniax perps": {
+   "date": "2026-12-03",
+   "display": "SomniaX Perps",
+   "source": "defillama-recent",
+   "url": "https://www.somniax.io",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "sp-crypto smartpokecrypto": {
+   "date": "2026-12-06",
+   "display": "SP-Crypto (SmartPokeCrypto)",
+   "note": "Live page unreachable: DNS_PROBE_STARTED for www.smartpokecrypto.com and smartpokecrypto.com (live-browser check 09:30-09:31 UTC Dec 6, reload + no-www retry both failed). Search-indexed copy exists but program page cannot be read from own page, so floor/gates/scope unverifiable \u2014 NOT GO. Retry only if domain resolves again.",
+   "source": "new-bug-bounty-search 2026-12-06 15:00 IST dork leg (search snippet showed Low $100-400 / Med $500-1,500 / High $2,000-7,500 / Crit up to $10,000+, sole discretion)",
+   "url": "https://www.smartpokecrypto.com/bug-bounty.html",
+   "verdict": "UNVERIFIED-DEAD-DOMAIN"
+  },
+  "sp-crypto smartpollcrypto": {
+   "date": "2026-12-07",
+   "display": "SP-Crypto (SmartPollCrypto mirror)",
+   "reason": "Mirror of the SP-Crypto template-clone at smartpollcrypto.com; final reward 'at the sole discretion of the SP-Crypto security core' - discretionary, no guaranteed floor. Same family as smartpokecrypto.com (UNVERIFIED-DEAD-DOMAIN Dec 6).",
+   "source": "new-bug-bounty-search 2026-12-07 00:00 IST dork leg",
+   "url": "https://www.smartpollcrypto.com/bug-bounty.html",
+   "verdict": "KILL"
+  },
+  "spectrocoin": {
+   "date": "2026-12-03",
+   "display": "SpectroCoin",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "sperax": {
+   "date": "2026-12-03",
+   "display": "Sperax",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "spiral dao": {
+   "date": "2026-12-03",
+   "display": "Spiral DAO",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "squads": {
+   "date": "2026-12-03",
+   "display": "Squads",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "stake dao": {
+   "date": "2026-12-03",
+   "display": "Stake DAO",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "starknet": {
+   "date": "2026-12-03",
+   "display": "Starknet",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "stellar": {
+   "date": "2026-12-03",
+   "display": "Stellar",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "stonkbullz": {
+   "date": "2026-12-03",
+   "display": "STONKBULLZ",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "stratidex": {
+   "date": "2026-12-03",
+   "display": "StratiDex",
+   "source": "defillama-recent",
+   "url": "https://stratidex.io",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "sumer": {
+   "date": "2026-12-03",
+   "display": "Sumer",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "sunlicense": {
+   "date": "2026-12-05",
+   "display": "SunLicense",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-05 21:00 IST fyi newly-launched (manual verify): self-hosted VDP, no cash rewards, credit only; fails $50 floor filter",
+   "url": "https://bugbounty.fyi/programs/sunlicense",
+   "verdict": "KILL"
+  },
+  "symmio": {
+   "date": "2026-12-03",
+   "display": "SYMMIO",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "szns": {
+   "date": "2026-12-03",
+   "display": "SZNS",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "templar": {
+   "date": "2026-12-03",
+   "display": "Templar",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "tessik": {
+   "date": "2026-12-05",
+   "display": "Tessik",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-05 21:00 IST direct-leg dork (manual verify): cash only Tier 1 Critical, typical $250-$2,500 at sole discretion, High/Med/Low get access/recognition only, no Low/Med cash floor; discretionary-only, fails $50 floor filter",
+   "url": "https://tessik-website-production.up.railway.app/security/bounty",
+   "verdict": "KILL"
+  },
+  "tether": {
+   "date": "2026-12-03",
+   "display": "Tether",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "the telegraph vdp": {
+   "date": "2026-12-07",
+   "display": "The Telegraph VDP",
+   "reason": "Intigriti VDP, no cash rewards disclosed; no URL verified this run",
+   "source": "fyi homepage recent-changes 2026-12-07 18:00 run (bountyhunte.rs: No reward disclosed)",
+   "url": "",
+   "verdict": "KILL"
+  },
+  "thebenefactor": {
+   "date": "2026-12-07",
+   "display": "TheBenefactor",
+   "reason": "No fixed reward table - 'proposed ranges, not guaranteed payments', final reward at team discretion; paid in own PIF token only",
+   "source": "dork-leg 2026-12-07 15:00 run",
+   "url": "https://thebenefactor.net/help/pages/thebenefactor-bug-bounty-program-v20-help-us-build-a-safer-socialfi-ecosystem",
+   "verdict": "KILL"
+  },
+  "ticko": {
+   "date": "2026-12-03",
+   "display": "Ticko",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "tokenlon": {
+   "date": "2026-12-03",
+   "display": "Tokenlon",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "tokenpocket": {
+   "date": "2026-12-03",
+   "display": "TokenPocket",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "trestle": {
+   "date": "2026-12-03",
+   "display": "Trestle",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "true markets perps": {
+   "date": "2026-12-03",
+   "display": "True Markets Perps",
+   "source": "defillama-recent",
+   "url": "https://truemarkets.co",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "true markets spot": {
+   "date": "2026-12-03",
+   "display": "True Markets Spot",
+   "source": "defillama-recent",
+   "url": "https://truemarkets.co",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "true markets swap": {
+   "date": "2026-12-03",
+   "display": "True Markets Swap",
+   "source": "defillama-recent",
+   "url": "https://truemarkets.co",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "udaya blockchain": {
+   "date": "2026-12-03",
+   "display": "Udaya Blockchain",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "CLOSE MISS"
+  },
+  "ufarm digital": {
+   "date": "2026-12-03",
+   "display": "UFarm Digital",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "uma": {
+   "date": "2026-12-03",
+   "display": "UMA",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "CHECKED"
+  },
+  "uphold": {
+   "date": "2026-12-03",
+   "display": "Uphold",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "upside inspectiv": {
+   "date": "2026-12-03",
+   "display": "Upside Inspectiv",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://bugbounty.fyi/programs/upside-inspectiv",
+   "verdict": "KILL"
+  },
+  "v8": {
+   "date": "2026-12-03",
+   "display": "V8",
+   "score": 1,
+   "source": "bot-run",
+   "url": "https://bugbounty.fyi/programs/v8",
+   "verdict": "UNVERIFIED"
+  },
+  "veda": {
+   "date": "2026-12-03",
+   "display": "Veda",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "velocity": {
+   "date": "2026-12-07",
+   "display": "Velocity Protocol",
+   "reason": "Bounties PAUSED while an audit is in progress (no bounties paid until audit complete); tiers are 'guidelines rather than a schedule', every submission assessed on its own facts - discretionary, no guaranteed floor. Solana onchain program + web app capped at High tier. Scored ~4/10, below GO.",
+   "source": "new-bug-bounty-search 2026-12-07 00:00 IST dork leg (verified live on own docs page)",
+   "url": "https://docs.velocity.exchange/protocol/risk-and-safety/bug-bounty",
+   "verdict": "STOP-4/10"
+  },
+  "venice": {
+   "date": "2026-12-06",
+   "display": "Venice",
+   "score": 6,
+   "source": "new-bug-bounty-search 2026-12-06 09:00 IST direct-leg (fyi fresh-to-hunt + recently-changed, scope+ VVV/DIEM contracts + Android app 5 Dec; manual verify live policy venice.ai/bug-bounty): self-hosted AI chat, Low $200 / Med $750 / High $2,500, paid USDC/VVV on Base; web app + API + Android/iOS + VVV/DIEM contracts; no fee/rep/KYC gate, video only one PoC option, AI-assisted reports OK if validated; no explicit safe harbor stated; rewards 'determined by Venice' (discretionary element); scored 6/10 GO-CONDITIONAL (floor +1, ceiling 0, picked-clean +2, fresh +1 scope change, lane +1, cheap +1, new-code 0)",
+   "url": "https://venice.ai/bug-bounty",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "venly": {
+   "date": "2026-12-03",
+   "display": "Venly",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "vesper by sypherscore": {
+   "date": "2026-12-03",
+   "display": "Vesper by SypherScore",
+   "source": "defillama-recent",
+   "url": "https://sypherscore.com/vesper",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "vigil bounties": {
+   "date": "2026-12-03",
+   "display": "Vigil Bounties",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "voltswap aggregator": {
+   "date": "2026-12-03",
+   "display": "VoltSwap Aggregator",
+   "source": "defillama-recent",
+   "url": "https://voltswap.org/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "walrus protocol": {
+   "date": "2026-12-03",
+   "display": "Walrus Protocol",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "walt io": {
+   "date": "2026-12-03",
+   "display": "Walt.io",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "webkit": {
+   "date": "2026-12-03",
+   "display": "WebKit",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "CHECKED"
+  },
+  "whitebit": {
+   "date": "2026-12-03",
+   "display": "WhiteBIT",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "wise telecom nodes": {
+   "date": "2026-12-03",
+   "display": "Wise Telecom Nodes",
+   "source": "defillama-recent",
+   "url": "https://wisetoken.com/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "wormhole": {
+   "date": "2026-12-03",
+   "display": "Wormhole",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "wsto vault": {
+   "date": "2026-12-03",
+   "display": "wstO Vault",
+   "source": "defillama-recent",
+   "url": "https://staking.o1.exchange/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "xion": {
+   "date": "2026-12-03",
+   "display": "XION",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "xoxno": {
+   "date": "2026-12-05",
+   "display": "XOXNO",
+   "score": 0,
+   "source": "manual-dork-2026-12-05-00:00",
+   "url": "https://bugbounty.fyi/programs/xoxno",
+   "verdict": "KILL"
+  },
+  "yahoo": {
+   "date": "2026-12-03",
+   "display": "Yahoo",
+   "source": "new-bounties-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "yearn": {
+   "date": "2026-12-03",
+   "display": "Yearn",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "KILL"
+  },
+  "yeno": {
+   "date": "2026-12-03",
+   "display": "YeNo",
+   "source": "BOUNTY-RULES.md",
+   "verdict": "STOP"
+  },
+  "yeno perps": {
+   "date": "2026-12-03",
+   "display": "YeNo Perps",
+   "source": "defillama-recent",
+   "url": "https://yeno.trade",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "ynab": {
+   "date": "2026-12-03",
+   "display": "YNAB",
+   "source": "new-bounties-sweep-2026-12-01.md",
+   "verdict": "CHECKED"
+  },
+  "yubit": {
+   "date": "2026-12-03",
+   "display": "YUBIT",
+   "source": "direct-web3-sweep-2026-12-03.md",
+   "verdict": "GO-CONDITIONAL"
+  },
+  "z-text": {
+   "date": "2026-12-05",
+   "display": "Z-TEXT",
+   "score": 5,
+   "source": "manual-dork-2026-12-05-00:00",
+   "url": "https://z-text.com/bug-bounty",
+   "verdict": "STOP-5/10"
+  },
+  "zama": {
+   "date": "2026-12-09",
+   "display": "Zama",
+   "reason": "Launched 2026-12-08 on Immunefi (Low $1,000 flat / Med $2,000 / High from $2,000 / Crit from $25,000, 9 smart-contract assets) \u2014 Immunefi is a skipped platform (Passport 25 + per-report fee)",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-09 03:00 IST (manual verify: bugbounty.fyi/programs/zama)",
+   "url": "https://bugbounty.fyi/programs/zama",
+   "verdict": "KILL"
+  },
+  "zentory": {
+   "date": "2026-12-07",
+   "display": "ZENTORY Protocol",
+   "reason": "All rewards 'Up to' ceilings only (Crit up to $25,000 / High up to $10,000 / Med up to $3,000 / Low up to $500 USDC), no per-finding floor; 'Most projects start at the lower end of the range'. Pre-mainnet; Immunefi listing at launch (skipped platform). Frontend out of scope.",
+   "source": "new-bug-bounty-search 2026-12-07 00:00 IST dork leg (verified live on own page)",
+   "url": "https://app.zentorylabs.com/bug-bounty",
+   "verdict": "KILL"
+  },
+  "zkapi": {
+   "date": "2026-12-03",
+   "display": "zkAPI",
+   "source": "defillama-recent",
+   "url": "https://zkapi.openanonymity.ai/",
+   "verdict": "CHECKED-NO-BOUNTY"
+  },
+  "zkmix": {
+   "date": "2026-12-03",
+   "display": "ZKMix",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "CLOSE MISS"
+  },
+  "zora": {
+   "date": "2026-12-03",
+   "display": "Zora",
+   "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  }
+ }
+}
