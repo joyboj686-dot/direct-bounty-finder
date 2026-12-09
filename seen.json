@@ -1,7 +1,7 @@
 {
  "_note": "Seeded from BOUNTY-RULES.md scoreboard + direct-web3-sweep-2026-12-02.md + direct-web3-sweep-2026-12-03.md + new-bounties-sweep-2026-12-01/02/03.md. Keys are normalized names (filters.normalize_name). The bot only reports candidates NOT in this map.",
  "enclaus_tasks": {},
- "last_run": "2026-12-09 02:58 IST",
+ "last_run": "2026-12-09 05:58 IST",
  "programs": {
   "1password": {
    "date": "2026-12-03",
@@ -2560,6 +2560,70 @@
    "date": "2026-12-03",
    "display": "Zora",
    "source": "direct-web3-sweep-2026-12-02.md",
+   "verdict": "KILL"
+  },
+  "moondraft": {
+   "date": "2026-12-09",
+   "display": "Moondraft",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-09 06:00 IST",
+   "url": "https://moondraft.com/bug-bounty",
+   "verdict": "KILL"
+  },
+  "torches": {
+   "date": "2026-12-09",
+   "display": "Torches Finance",
+   "score": 4,
+   "source": "new-bug-bounty-search 2026-12-09 06:00 IST",
+   "url": "https://github.com/TorchesFinance/bug-bounty",
+   "verdict": "KILL"
+  },
+  "archer": {
+   "date": "2026-12-09",
+   "display": "Archer",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-09 06:00 IST",
+   "url": "https://github.com/ballista-tech/archer-sdk/blob/d19d5ec00c58307cde514c1df10526a65214a3e8/SECURITY.md",
+   "verdict": "KILL"
+  },
+  "payperq": {
+   "date": "2026-12-09",
+   "display": "PayPerQ",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-09 06:00 IST",
+   "url": "https://github.com/PayPerQ/ppq-enclave-proxy/blob/main/SECURITY.md",
+   "verdict": "KILL"
+  },
+  "tempo": {
+   "date": "2026-12-09",
+   "display": "Tempo",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-09 06:00 IST",
+   "url": "https://github.com/tempoxyz/tempo",
+   "verdict": "KILL"
+  },
+  "paraspell": {
+   "date": "2026-12-09",
+   "display": "ParaSpell",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-09 06:00 IST",
+   "url": "https://github.com/paraspell/xcm-tools",
+   "verdict": "KILL"
+  },
+  "digibyte-atb": {
+   "date": "2026-12-09",
+   "display": "ATB Wallet for DigiByte",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-09 06:00 IST",
+   "url": "https://github.com/JohnnyLawDGB/digibytewallet-android/blob/bbe73f9918770fcc441e42f9fddbcfcdc0ee2870/BUG-BOUNTY.md",
+   "verdict": "KILL"
+  },
+  "dero": {
+   "date": "2026-12-09",
+   "display": "Dero",
+   "score": 0,
+   "source": "new-bug-bounty-search 2026-12-09 06:00 IST",
+   "url": "https://gist.github.com/kayabaNerve/b754e9ed9fa4cc2c607f38a83aa3df2a",
    "verdict": "KILL"
   }
  }

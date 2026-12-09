@@ -37,7 +37,7 @@ A program passes only if **all** of these hold:
 
 ## Dedup (`seen.json`)
 
-Ships seeded with ~390 programs already scored, each with verdict, score, date, and source URL. Each run reports only candidates **not** in `seen.json`, then adds everything it checked.
+Ships seeded with ~400 programs already scored, each with verdict, score, date, and source URL. Each run reports only candidates **not** in `seen.json`, then adds everything it checked.
 
 ## Output
 
