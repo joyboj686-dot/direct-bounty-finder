@@ -53,9 +53,23 @@ FEE_PATTERNS = [
     r"\$\d+(?:\.\d+)?\s*(?:usdc|usd|eth)?\s*(?:submission|entry|processing) fee",
     r"non-refundable.*fee",
     r"deposit(?:ed)?\s*(?:of\s*)?[\d,]+\s*(?:w|usdc|usd|eth|tokens?)",
+    r"deposit (?:is )?required",
+    r"must deposit",
+    r"\$[\d,]+ deposit",
     r"stake(?:d)?\s*(?:of\s*)?\$?[\d,]+",
     r"\$250\s*(?:usdc\s*)?stake",
     r"entry fee",
+]
+
+# Eligibility gates the hunter cannot clear (Rule 5): geography,
+# paid account. Negated mentions ("no paid account required") are
+# filtered by _find's negation check.
+ELIGIBILITY_PATTERNS = [
+    r"(?:u\.?s\.?|united states) residents? only",
+    r"only (?:open to )?(?:u\.?s\.?|united states) residents?",
+    r"must be (?:a )?(?:u\.?s\.?|united states) resident",
+    r"paid (?:account|subscription|plan) (?:is )?required",
+    r"requires? a paid (?:account|subscription|plan)",
 ]
 
 GATE_PATTERNS = {
@@ -88,13 +102,16 @@ def normalize_name(name):
     """Canonical key for dedup: lowercase, strip platform suffixes/punct."""
     n = name.lower().strip()
     n = re.sub(r"\s*\((?:bugcrowd|intigriti|bugrap|remedy|mantis|hackerone|direct|hackenproof)[^)]*\)", "", n)
-    n = re.sub(r"[^a-z0-9]+", " ", n)
+    # Keep non-ASCII letters: an all-non-ASCII name must not collapse
+    # to an empty key shared by every such program (H9).
+    n = re.sub(r"[^\w]+", " ", n, flags=re.U)
+    n = re.sub(r"_+", " ", n)
     n = re.sub(r"\s+", " ", n).strip()
     # "1Password Bug Bounty Program" and "1Password" are the same program.
     for suffix in (" bug bounty program", " bug bounty", " bounty program"):
         if n.endswith(suffix):
             n = n[: -len(suffix)].strip()
-    return n
+    return n or name.lower().strip()
 
 
 def strip_html(text):
@@ -105,12 +122,33 @@ def strip_html(text):
     return re.sub(r"\s+", " ", text)
 
 
+_NEGATION = re.compile(r"\b(?:no|not|never|without|free of)\b[^.]{0,30}$", re.I)
+
+
 def _find(patterns, text):
+    """First pattern match that is not negated ("No submission fee"
+    must not kill — M9). A match is negated when a negation word
+    appears shortly before it in the same sentence."""
     for pat in patterns:
-        m = re.search(pat, text, re.I)
-        if m:
+        for m in re.finditer(pat, text, re.I):
+            before = text[max(0, m.start() - 40):m.start()]
+            if _NEGATION.search(before):
+                continue
             return m.group(0).strip()
     return None
+
+
+def _safe_harbor_stated(low):
+    """True only for a non-negated safe-harbor statement (M9)."""
+    for m in re.finditer(r"safe harbor", low):
+        before = low[max(0, m.start() - 40):m.start()]
+        after = low[m.end():m.end() + 30]
+        if _NEGATION.search(before):
+            continue
+        if re.match(r"\s*(?:is\s+)?(?:not|never)\b", after):
+            continue
+        return True
+    return False
 
 
 def parse_reward_table(text):
@@ -123,29 +161,43 @@ def parse_reward_table(text):
     """
     low_text = text.lower()
     result = {"amounts": [], "tiers": {}, "has_table": False}
-    for m in re.finditer(r"\$\s*([\d,]+(?:\.\d+)?)", low_text):
+    for m in re.finditer(r"\$\s*(\d[\d,]*(?:\.\d+)?)", low_text):
         try:
             result["amounts"].append(float(m.group(1).replace(",", "")))
         except ValueError:
             pass
     # Look for "Low $100–$500" style ranges, per severity, in order.
+    # The gap between severity word and $ must not cross a sentence
+    # boundary or another severity word: "Low: no payout. Critical
+    # $5,000" is NOT a $5,000 Low floor (H6). Amounts must start with
+    # a digit so "Low $," cannot crash the parse (M4).
+    sev_alt = "|".join(SEVERITY_WORDS)
     for sev in SEVERITY_WORDS:
         pat = (
-            r"\b" + sev + r"\b[^$]{0,40}?"
-            r"\$\s*([\d,]+)(?:\s*(?:-|–|—|to)\s*\$?\s*([\d,]+))?"
+            r"\b" + sev + r"\b"
+            r"(?:(?!\b(?:" + sev_alt + r")\b)[^$.]){0,40}?"
+            r"\$\s*(\d[\d,]*)(?:\s*(?:-|–|—|to)\s*\$?\s*(\d[\d,]*))?"
         )
         m = re.search(pat, low_text)
         if not m:
             continue
-        lo = float(m.group(1).replace(",", ""))
-        hi = float(m.group(2).replace(",", "")) if m.group(2) else lo
-        # Is THIS tier introduced as "up to $X"? Only the words between
-        # the severity word and its own $ sign count — an "up to $30k"
-        # in the page intro ("pays up to $30,000") must not poison a
-        # real "Low $50–$300" range further down the page.
+        try:
+            lo = float(m.group(1).replace(",", ""))
+            hi = float(m.group(2).replace(",", "")) if m.group(2) else lo
+        except ValueError:
+            continue
+        # Is THIS tier a ceiling ("up to $X", "maximum of $X",
+        # "$X maximum")? Only words attached to this tier's own
+        # amount count — an "up to $30k" in the page intro must not
+        # poison a real "Low $50–$300" range further down (H7).
         segment = m.group(0)
         dollar_at = segment.find("$")
-        up_to = bool(re.search(r"up to", segment[:dollar_at])) if dollar_at >= 0 else False
+        before_amt = segment[:dollar_at] if dollar_at >= 0 else ""
+        after_amt = low_text[m.end():m.end() + 20]
+        up_to = bool(
+            re.search(r"up to|max(?:imum)?|less than", before_amt)
+            or re.match(r"\s*(?:maximum|max)\b", after_amt)
+        )
         result["tiers"][sev] = {"min": lo, "max": hi, "up_to_only": up_to}
     result["has_table"] = bool(result["tiers"])
     return result
@@ -199,6 +251,12 @@ def score_candidate(name, text, source_url, own_page=False, platform_hint=None):
         kills.append(f"fee/deposit/stake gate: '{fee}' (Rule 3)")
         evidence.append(f"fee/deposit: {fee}")
 
+    # --- Rule 5: eligibility gates (US-only, paid account) — H8 ---
+    elig = _find(ELIGIBILITY_PATTERNS, low)
+    if elig:
+        kills.append(f"eligibility gate: '{elig}' (Rule 5)")
+        evidence.append(f"eligibility: {elig}")
+
     # --- Rule 4: floor ---
     floor = None
     floor_sev = None
@@ -239,19 +297,28 @@ def score_candidate(name, text, source_url, own_page=False, platform_hint=None):
         kills.append(f"verbatim AI ban: '{ai_ban}' (Rule 6)")
         evidence.append(f"AI ban: {ai_ban}")
 
-    # --- Shared pot / token-only flags (not auto-kills, docked) ---
+    # --- Shared pot voids the floor (Rule 4: shared pots do NOT
+    # count as a per-finding floor — M10). Token-only is docked. ---
     shared_pot = bool(re.search(r"shared (?:pot|pool)|contest pot|pool of", low))
     token_only = _find(TOKEN_ONLY_PATTERNS, low)
+    if shared_pot and floor is not None:
+        floor = None
+        floor_sev = None
+        evidence.append("shared-pot wording voids the floor (Rule 4)")
 
     # --- Scoring (only meaningful if a floor exists) ---
+    # Bands must make every verdict reachable (M1): floor 3 + Low 1
+    # + Critical 1 + safe harbor 1 + own page 1. Medium-floor own
+    # page reaches 6 (GO); Low-floor aggregator copy reaches 6
+    # (GO-CONDITIONAL); Low-floor own page reaches 7.
     if floor is not None:
-        score += 2  # real floor at Low/Medium
+        score += 3  # real floor at Low/Medium
         if floor_sev == "low":
             score += 1
         crit = table["tiers"].get("critical")
         if crit and crit["max"] >= 5000:
             score += 1
-    if "safe harbor" in low:
+    if _safe_harbor_stated(low):
         score += 1
         evidence.append("safe harbor stated")
     if own_page:
@@ -259,9 +326,6 @@ def score_candidate(name, text, source_url, own_page=False, platform_hint=None):
     if token_only:
         score -= 1
         evidence.append(f"token-only payout flag: {token_only}")
-    if shared_pot:
-        score -= 1
-        evidence.append("shared-pot wording found")
     if kills:
         score = min(score, 4)  # a hard kill can never be GO
     score = max(0, min(10, score))
