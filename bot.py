@@ -39,7 +39,8 @@ import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from filters import (  # noqa: E402
-    GO_THRESHOLD, normalize_name, score_candidate, strip_html,
+    GO_THRESHOLD, normalize_name, parse_reward_table, score_candidate,
+    strip_html,
 )
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -101,14 +102,55 @@ def fetch(session, url, timeout=20):
 
 
 def load_seen():
+    if not os.path.exists(SEEN_PATH):
+        return {"programs": {}}
     with open(SEEN_PATH) as f:
         data = json.load(f)
+    if not isinstance(data, dict):
+        raise ValueError(f"{SEEN_PATH} is not a JSON object — fix or remove it")
+    data.setdefault("programs", {})
     return data
 
 
 def save_seen(data):
-    with open(SEEN_PATH, "w") as f:
+    # Atomic write (H2): dump to a temp file in the same directory,
+    # fsync, then rename over seen.json. A crash mid-write can never
+    # leave a truncated/corrupt seen.json behind.
+    tmp_path = SEEN_PATH + ".tmp"
+    with open(tmp_path, "w") as f:
         json.dump(data, f, indent=2, sort_keys=True)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(tmp_path, SEEN_PATH)
+
+
+LOCK_PATH = os.path.join(BASE_DIR, ".bot.lock")
+
+
+def acquire_lock():
+    """Single-run lock (H5). Returns True if acquired. A lock older
+    than 2 hours is treated as stale (crashed run) and taken over."""
+    try:
+        fd = os.open(LOCK_PATH, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+    except FileExistsError:
+        try:
+            age = time.time() - os.path.getmtime(LOCK_PATH)
+        except OSError:
+            age = 0
+        if age < 2 * 3600:
+            return False
+        os.unlink(LOCK_PATH)
+        return acquire_lock()
+    with os.fdopen(fd, "w") as f:
+        f.write(str(os.getpid()))
+    return True
+
+
+def release_lock():
+    try:
+        os.unlink(LOCK_PATH)
+    except OSError:
+        pass
 
 
 def slug_to_name(slug):
@@ -196,11 +238,15 @@ def source_github(session, seen, limit, log):
             log.append("GitHub search returned non-JSON — skipping")
             return out
         for repo in items:
-            full = repo["full_name"]
+            if not isinstance(repo, dict):
+                continue
+            full = repo.get("full_name")
+            name = repo.get("name")
+            if not full or not name:
+                continue
             if full in seen_repos:
                 continue
             seen_repos.add(full)
-            name = repo["name"]
             if normalize_name(name) in seen["programs"]:
                 continue
             # Only chase repos that look like a bounty program doc, not
@@ -215,10 +261,14 @@ def source_github(session, seen, limit, log):
 
 
 def _github_repo_docs(session, repo, log):
-    """Fetch SECURITY.md / BUG_BOUNTY_PROGRAM.md from a repo's default branch."""
-    out = []
+    """Fetch SECURITY.md / BUG_BOUNTY_PROGRAM.md from a repo's default branch.
+
+    Prefer a doc with a parseable reward table: the first
+    keyword-matching doc (often a generic SECURITY.md) must not
+    suppress the real policy doc (M12)."""
     full = repo["full_name"]
     branch = repo.get("default_branch") or "main"
+    fallback = None
     for fname in ("SECURITY.md", "BUG_BOUNTY_PROGRAM.md",
                   "docs/BUG_BOUNTY_PROGRAM.md", "backend/docs/BUG_BOUNTY_PROGRAM.md"):
         url = f"https://raw.githubusercontent.com/{full}/{branch}/{fname}"
@@ -228,11 +278,14 @@ def _github_repo_docs(session, repo, log):
             continue
         if "bounty" not in text.lower() and "$" not in text:
             continue
-        out.append({"name": repo["name"], "source_url": url, "text": text,
-                    "own_page": True, "fetch_error": None,
-                    "repo": full})
-        return out  # first bounty doc found is enough
-    return out
+        cand = {"name": repo["name"], "source_url": url, "text": text,
+                "own_page": True, "fetch_error": None,
+                "repo": full}
+        if parse_reward_table(text)["has_table"]:
+            return [cand]
+        if fallback is None:
+            fallback = cand
+    return [fallback] if fallback else []
 
 
 def source_defillama(session, seen, limit, log):
@@ -247,8 +300,13 @@ def source_defillama(session, seen, limit, log):
     except ValueError:
         log.append("DefiLlama API returned non-JSON — skipping")
         return out
+    if not isinstance(protocols, list):
+        log.append("DefiLlama API returned unexpected shape — skipping")
+        return out
     cutoff = int(time.time()) - 21 * 86400
-    recent = [p for p in protocols if p.get("listedAt") and p["listedAt"] >= cutoff]
+    recent = [p for p in protocols
+              if isinstance(p, dict) and p.get("listedAt")
+              and p["listedAt"] >= cutoff]
     recent.sort(key=lambda p: p["listedAt"], reverse=True)
     log.append(f"DefiLlama: {len(recent)} protocols listed in the last 21 days")
     checked = 0
@@ -282,8 +340,11 @@ def source_defillama(session, seen, limit, log):
         bounty_url = m.group(1) if m else url
         if bounty_url.startswith("/"):
             bounty_url = url.rstrip("/") + bounty_url
+        # Text scored is the HOMEPAGE, not the bounty page, even when
+        # a bounty link was found — do not claim own-page verification
+        # for text that was never fetched from that URL (M3).
         out.append({"name": name, "source_url": bounty_url, "text": text,
-                    "own_page": True, "fetch_error": None})
+                    "own_page": False, "fetch_error": None})
     log.append(f"DefiLlama: {checked} new homepages checked")
     return out
 
@@ -325,7 +386,11 @@ def source_enclaus(session, seen, log):
         try:
             bounty = float(t.get("bountyUsdg") or 0)
         except (TypeError, ValueError):
-            bounty = 0.0
+            # Malformed amount: do not record as seen with bounty 0,
+            # or a real >=$50 task is suppressed forever (M6).
+            log.append(f"  Enclaus task {tid}: malformed bountyUsdg "
+                       f"{t.get('bountyUsdg')!r} — not recorded, will retry")
+            continue
         entry = {
             "id": tid,
             "bounty_usdg": bounty,
@@ -421,9 +486,9 @@ def render_report(run_ts, results, log, counts, enclaus_hits=None,
     if not misses:
         lines.append("_None._")
     for r in misses:
-        lines.append(f"- **{r['name']}** — {r['score']}/10, floor "
-                      f"${r['floor_usd']:,.0f}" if r["floor_usd"] else f"- **{r['name']}** — {r['score']}/10"
-                      f" — {'; '.join(r['evidence'][:2])}. {r['source_url']}")
+        floor_s = f", floor ${r['floor_usd']:,.0f}" if r["floor_usd"] else ""
+        lines.append(f"- **{r['name']}** — {r['score']}/10{floor_s}"
+                     f" — {'; '.join(r['evidence'][:2])}. {r['source_url']}")
     lines.append("")
     lines.append("## Kills / downgrades this sweep (one-line evidence each)")
     lines.append("")
@@ -470,6 +535,16 @@ def main():
                     help="do not write back seen.json")
     args = ap.parse_args()
 
+    if not acquire_lock():
+        print("Another bot run is in progress (.bot.lock) — exiting.")
+        return
+    try:
+        _run(args)
+    finally:
+        release_lock()
+
+
+def _run(args):
     run_ts = now_ist()
     seen = load_seen()
     seen_before = len(seen["programs"])
@@ -489,6 +564,7 @@ def main():
                 "name": cand["name"], "source_url": cand["source_url"],
                 "score": 0, "verdict": "UNVERIFIED", "floor_usd": None,
                 "floor_severity": None, "kills": [],
+                "fetch_error": cand["fetch_error"],
                 "evidence": [f"fetch failed: {cand['fetch_error']}"],
             })
             continue
@@ -513,21 +589,26 @@ def main():
         "unverified": sum(1 for r in results if r["verdict"] == "UNVERIFIED"),
     }
 
-    # Update seen.json with everything checked this run.
+    # Stage seen.json updates, but do NOT commit yet (H3): reports
+    # are written first, so a crash cannot mark discoveries seen
+    # before they exist in a report. Fetch-error candidates are not
+    # recorded at all — a transient failure must not permanently
+    # skip a program (M2).
     for r in results:
+        if r.get("fetch_error"):
+            continue
         seen["programs"][normalize_name(r["name"])] = {
             "display": r["name"], "source": "bot-run",
             "verdict": r["verdict"], "score": r["score"],
             "date": run_ts.date().isoformat(), "url": r["source_url"],
         }
     seen["last_run"] = run_ts.strftime("%Y-%m-%d %H:%M IST")
-    if not args.no_update_seen:
-        save_seen(seen)
 
     report_md = render_report(run_ts, results, log, counts,
                               enclaus_hits=enclaus_hits,
                               enclaus_open=enclaus_open)
-    stamp = run_ts.strftime("%Y-%m-%d-%H%M")
+    # Second precision: same-minute runs must not overwrite (H4).
+    stamp = run_ts.strftime("%Y-%m-%d-%H%M%S")
     os.makedirs(REPORTS_DIR, exist_ok=True)
     md_path = os.path.join(REPORTS_DIR, f"{stamp}.md")
     json_path = os.path.join(REPORTS_DIR, f"{stamp}.json")
@@ -548,6 +629,10 @@ def main():
     }
     with open(json_path, "w") as f:
         json.dump(summary, f, indent=2)
+
+    # Reports exist on disk — now it is safe to commit seen.json (H3).
+    if not args.no_update_seen:
+        save_seen(seen)
 
     print(f"Direct bounty bot — {run_ts.strftime('%Y-%m-%d %H:%M IST')}")
     print(f"Checked {counts['checked']} new candidates "
